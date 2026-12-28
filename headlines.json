@@ -1,61 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T11:38:37.495175+00:00",
+    "generated_at": "2026-12-28T21:42:25.169945+00:00",
     "version": 7
   },
   "sections": {
     "breaking": [
-      {
-        "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "The evidence is missing; the confidence is present."
-      },
-      {
-        "title": "US launches military operation in Cuba after months of Trump pressure on communist regime - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa01FaU1pa2JfakZOY3VaNTFUOTZ0N0FZeWVyaUR6TDY4UjF0bm1zYmFEMVJxVjE5UEJ5NHE3ZXpOcTBxT1FnLVVxbVNPNEdOZ2kxc19LQ0VjalFiVTBzZnJvd1N5cWFNaUtBUk5UenZsdGh5X0d2YV9YVGZfeV9IM3NwOGZhUFc4WENfczllVGRILUE3dEo2OUREYVlPbkdLY2ZwSVBSUWtKdk5qelRr0gG0AUFVX3lxTE5ENHZWTjYyRW5rLV9WMEVjNTBQQ1BGVG90SXBERXlnX091NER1N0o4RUxMUVN0a1FVODJXeWpMSTRDQ2FEY3lkaVBlZGtoMW5GNktjY2dFamdPZm5qZ3NzVTByZlQxSnIzbFZSNm5WWmxxdWluTDkwQVFfcXRGdlhFN0xNc0ZYS3l0NnZPcFBqZTFBcllaa2xiS2t6SzBtVWQ0c2djTFA0aUtxQVl0S2ZDMno0TQ?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "We love a plan that collapses on contact."
-      },
-      {
-        "title": "Trump says US hit military targets in Cuba - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "We’re calling it a plan. That’s generous."
-      },
-      {
-        "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnFHWkxVQS1uUmF3bng2cHhTNmZWSTREU0NJVzRldy0wdjQ5bjN3STBzZzJoOHM1X1BTZDRRbUJuemhwODVGaXdBdTl6Sjk2MmpPVU1NU3M1cEExRi1EWWJjRHFITEYwODNNcGY0cE1Sdm50dm1TT0MyOVJfenNRTW5hSDZrMmlCUEFBd0YyWnVwRWE3c3RXaV8wbEVGMmNvQ3FJVmdnOGtVdEJRcHpZUk14Z3VCM1RuemxHUXh3VjjSAcYBQVVfeXFMTkliU041ODlnbVZKQ2lEaW5XZ2U4Wk9tdU9xa09oQXZqdThaUlhfZmNHNXpkbERDbW43aUpWdVdBUkxyR2R0Ti1uU0xHX2ktdmhLd0s1TFZfTFdQUF9pc1p4czVSUEJKVl9UT1dOMGpXSlE5R3RncjlHeHJVak9wN19KcEhzYnhnc1dSUWFyNjIyME5qOUUzQlJWR3VielhsOUpHRHcxNzk5WGVoWmRobHplQ1VNdmR0MjYxTUFRWkt6aF92MDVn?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "The strategy appears to be ‘hope.’"
-      },
-      {
-        "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "This is why people drink decaf—less optimism."
-      },
-      {
-        "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2FET3lxYWIwMXVuUVppZ2g5YUZfOFMzQkFIX2JrN0JOYUFDanlldS1oYUNEamxLbGFCR2h4QjhHbUY1SHN5Y1ZzWTdUajliTFExNTFHOUNfRlpKLWJiN1R5R1ZwTGdRdUotT3BJa1Bhc2ozalBqSDlUUU5PV1JQaHcwWDF4VVhYcElvVmNLbVJhVnJYTnlrcThodzl3SEwwaWfSAacBQVVfeXFMTVVUcFNGNm9ZVFdQU015aThnTnA0VHhfYlV1aXg1eVBiU1RIS0xCUEg5Mi1MYWIwbU5jQ2FmUEx4OVVQT19mZTRaSXpVRWJCR1hTU0xDY2dQbGg2RHVUQk5ac3VYeVg1WWIwandRSFRHb3pMaURqd2FiSDVwM1FGaGpFTy1zcnFIb2NpdmxiMWRzLXpwUk5wNk1VbFlhQmdUeFVPRDRiZzA?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "Everyone involved thinks they’re the main character."
-      },
-      {
-        "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "This is a case study in how not to do this."
-      }
-    ],
-    "developing": [
       {
         "title": "How volcanic ash from a Mount Fuji eruption could paralyse Tokyo - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03bUJYWDhhckZKVVVaSDc0U1NPendnTmR1dnAwQTNLSS1XYkNWbUROWjFLRGhhX1VlcEpEdnpUU0V0Z01zQ2dLeXJSenZQTlVpOU1Td0stcTQydUp4c2ZwODRTbUh5Q0k?oc=5",
@@ -64,46 +13,90 @@
         "snark": "Reality remains undefeated."
       },
       {
-        "title": "49ers vs Chiefs and Titans vs Raiders picks: The market changed the call on Kansas City - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDRaMnJEVkU2MkdVM2ZYaGFIVUlQVnFFS0Vxa2tya09qSTZjVnhOVFFzci1oWUNrQ2dKMEhUbHM0WE9Qb0hfbkhJcjNlVFV1UFVPMVZwaldLdHVfdDNVdjlWanI3R1ZSNjBpeTYxdFlGYlU2UDExNVVrLUREUnJYbUlISG1MNDhQNEpDRkNaU0R5bHNOTVZQYkNfd0tsVGVVcTFzUzl1UkNDM0pLNUdiSg?oc=5",
+        "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHdtWmc1YzE1NjRydEU0Sm9qb1JRQzY2OVhaNlRtQmpfNkZqdUdRTnY3V0MzdUw1eWVaOUdFNm1qZG9tVk16b1BSa1hhVEdmZWFRZGR4R1dYbnk3a0ZrMlhMV0dGUFFBb2xqbnR0UERXaTBkM2tkOHB2US1faTNIRTRJRUxsS01lMjd5TkFaR2ZreTJmbU1fX3d5ZTl5S3laaGRIdnhNdlZjd3hWbng0bWkyUXBFT29la1dn0gHAAUFVX3lxTFBHNEN3eVBvQ2ZLc3I5YjBtVEUzTG95UW5pUTBiWVpqejloVjhRSllwTGVtM3VKdThEaTViVEJQcXRhX091S1NPXy02bUNIQmJTbWpZZ2o5UElqU2RfWEJBVEpLRWt1T1FSZVBxTW5Vanctdm5GTmN2UXpFeHJwNnpYQS1NMkNPM1pIS190RXVBSG80TmVLRkJlNHI5MHhETGpXOUNJelpOOWhTZ1NvV0RBQWtFdWxnRnFsYVBnLXJTaw?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "Another victory for the ‘wait, what?’ community."
+        "snark": "The PR team is about to earn their keep."
       },
       {
-        "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+        "title": "Photos show aftermath of US strikes on Cuba - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUYyeV9mcm1LLXluc054eEN4Wi0tUTJLM1dwb3pydzdybzlVa2F5V1p5bVlZSVYyWENvb3BxelpvQjhMWDREc09WT0hNajdlZW5yVjZyTmJrSHRIS2prM25zcDVjWV9aS1Jqd1dobGZHWHBpVG5GTjRodF9DelM5MEo3Y0hYN1pSR2c?oc=5",
         "source": "Reuters",
-        "tragic": true,
-        "snark": ""
+        "tragic": false,
+        "snark": "This has the energy of a meeting that should’ve been an email."
       },
       {
-        "title": "San Francisco 49ers are the best team in football and will prove it against the Chiefs - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEhNUzZRNUhzLW41WmpwOW9LQzUtT09IaEZTZ09Ra2w2Smc1MG9WTS16anJ1cWpwWmFvbmwyX2QwbnhoOGxWWWFBdjdzbEpJa3RzZ3ltRVVtdGFqN0k1cjlTWmxUYmJ3eHJwUVJVY0dXQjJJcWFHSXQ5TlhSWEVTTld3UEp5NUxjeE9YUkRVelV1U2dTRWc?oc=5",
+        "title": "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17 - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0ktcTR5enFkcWZSaGs4elBpZHhHMHl0bHRhZnBrWTJZQ2d3bTU4ZHJXWDlvZ2RJcFJ2VzZxby1zMkFiOUhfVkE5enZqNGNuZWU1YmFWRUFseENfZDlFS25NaGxIaHJfWnh0MXNlU3RYd0h2dm1VOGs2VDFxVmRpcUFJVFdFVnhXa3I2bHNwVEZmalY0bVlUMXhXYTIzdzFNVUV4dXhJYjBqcHpfMmJXVlJzbllYNUVFTXdONA?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "Somebody just reinvented a mistake from 2009."
+        "snark": "It’s a bold claim for someone with no citations."
       },
       {
-        "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
         "source": "Reuters",
-        "tragic": true,
-        "snark": ""
+        "tragic": false,
+        "snark": "Truly inspiring levels of self-assurance."
       },
       {
-        "title": "Americans flock to Florida as the Sunshine State prepares for new leadership - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZmF0TXRYRTg1Zl85TEdiNFBHMzBGTlNXRE85c3Y5YmJCRU04VTZwem14RHJ1MkcyUVJyYzlRZHZoNTN1NDVkZUFLd09oOWZIZFVGZjZn?oc=5",
+        "title": "Army vs. Virginia Tech Military Bowl best bets: service academies just don't lose bowl games - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYkdYWmxPalR3c1JNV05mOUZzMFNOLWx5eFJMNWhBRmpJUFczbUREanVYYnV6YnBtNnBiSW40VnFKM2RSalFfYU5STVIxZ09wVXBiUHE2NHp6bzlkQkdkbWpQekdwTF96NmpaRHNsNWdoQnA0Q0FqRnR5Z19nbjAweGVzQjZsRUZ1S3NlcG9nV0dUMENyUFhxQnJ6bUo3S3BsVGgwSzBwWmJlOVQ2Ti1UM0JHMUFJWjNGXzZGM0R4cFJYeWNpWjlJdg?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "This is either a breakthrough or a rerun."
+        "snark": "Ambitious levels of wishful thinking."
       },
       {
-        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+        "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
         "source": "Reuters",
         "tragic": false,
-        "snark": "The headline is spicy; the details are plain oatmeal."
+        "snark": "The spin cycle is set to ‘maximum.’"
+      }
+    ],
+    "developing": [
+      {
+        "title": "US launches military operation in Cuba after months of Trump pressure on communist regime - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa01FaU1pa2JfakZOY3VaNTFUOTZ0N0FZeWVyaUR6TDY4UjF0bm1zYmFEMVJxVjE5UEJ5NHE3ZXpOcTBxT1FnLVVxbVNPNEdOZ2kxc19LQ0VjalFiVTBzZnJvd1N5cWFNaUtBUk5UenZsdGh5X0d2YV9YVGZfeV9IM3NwOGZhUFc4WENfczllVGRILUE3dEo2OUREYVlPbkdLY2ZwSVBSUWtKdk5qelRr0gG0AUFVX3lxTE5ENHZWTjYyRW5rLV9WMEVjNTBQQ1BGVG90SXBERXlnX091NER1N0o4RUxMUVN0a1FVODJXeWpMSTRDQ2FEY3lkaVBlZGtoMW5GNktjY2dFamdPZm5qZ3NzVTByZlQxSnIzbFZSNm5WWmxxdWluTDkwQVFfcXRGdlhFN0xNc0ZYS3l0NnZPcFBqZTFBcllaa2xiS2t6SzBtVWQ0c2djTFA0aUtxQVl0S2ZDMno0TQ?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "We love a plan that collapses on contact."
+      },
+      {
+        "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "This is a case study in how not to do this."
+      },
+      {
+        "title": "Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "Nothing says ‘serious’ like a sudden rush to explain."
+      },
+      {
+        "title": "2026 from above: Best aerial photos of the year - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTh2ZVlvenNZbkhBWUpOS0RzSEtzRWhqdkxxd01jSFZ3cU5DSklrSUMzM0dndzVxOW5CNXg4UkpwdFB2bVV0Tkx0RFJ2YnhSNWx2dkVRaVoyLVFCWlBBNi12amYyRGNRZVVJSml4WjlpZF9lRWVzcnR3OThCNW95czJIaTFsZw?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "High drama, low signal."
+      },
+      {
+        "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory' - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQdIBuwFBVV95cUxNZXhwVGVnbVB0N2ZuS3EyNXFuNHktUF9KS3B6YkJUSFJHSmtRYlU4UUhQYmItRkh0MFNNcnR4MVMtR1ZfdU9zYUZCcFQ2eFpyTnI2ZE9hdnNPOENMWnlIWkgtc2xjSmRwdVNmcDU3am5uUXdjZzdId0w2YTZ5aU9JYkNXT2h4U0tUTWNaUmRNMXNVMUk2c3d0ZVY1N3pGZkZKX2tXQWNySjREeEtkOHNJQXFYQjIxOUJBNVVn?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "It’s giving ‘we’ll workshop it later.’"
+      },
+      {
+        "title": "Fighter jets unleash 32 weapons on Cuba from US airspace - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wYVFLOHVyQ09wSlQ5c3pUWWt4cHRxcGF3QWNJZXZBZmpNUW00RjR3bWxiTnJtOTRXTzN2Tzd3UG91T2MzZnlkcTB4WjZpYlRBaTJfeC1B?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "Bold strategy. Let’s see if it survives contact with reality."
       },
       {
         "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere - Reuters",
@@ -113,11 +106,11 @@
         "snark": "A classic case of ‘sounds right’ vs ‘is right.’"
       },
       {
-        "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFV1Rl9lbXNZZG92amRoZ1VTdlBBZThsMHp5bEtHZjVhNXB0UlVGbGlkQjQ0UW1jUE1pLXFBczFjd3FST2EybWt5dkRmQll2NFlzNUFwRTExN29yTmN3ZHZPR2NIbTI3Ry1vZ2d5clRRS3FBWER3elhoaXVTd2YzZXZpZkw4VUtIUVdmWXJQRllDYk85bEJ1M0tVZmM0bE5RQUxHLW5rY1ZYUkhJWFMzd3gyRHdVYXNFNHQxN2ZZZmswYms?oc=5",
+        "title": "Ex-NFL wide receiver criticizes Trump administration after US military strikes Cuba - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEhXQjRLUDR3dFdaeExGdnlyVWN6Szl0cURjRHNFVTJFSHpqT1BfWWdoekl1cGptOWFXY1FIRjIzbzZVS0dybnk5Rm9BVFVCa2x0WVpGQm1oVWJ3WEdDREwtMTlKNjJzVkRwWDBLam8wUVpRUHNGeXZNQnVuX3hvcHg1WmdLaVowMTFBUDBoSTM5ekhpWkI4c1VMR3NmTkNmbTFCR3hBX3gyU1RNQXdTZmRlNkhib3c?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "We regret to inform you the plot has thickened again."
+        "snark": "This is why people drink decaf—less optimism."
       },
       {
         "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs - Reuters",
@@ -125,6 +118,13 @@
         "source": "Reuters",
         "tragic": false,
         "snark": "It’s a bold claim for someone with no citations."
+      },
+      {
+        "title": "49ers vs Chiefs and Titans vs Raiders picks: The market changed the call on Kansas City - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDRaMnJEVkU2MkdVM2ZYaGFIVUlQVnFFS0Vxa2tya09qSTZjVnhOVFFzci1oWUNrQ2dKMEhUbHM0WE9Qb0hfbkhJcjNlVFV1UFVPMVZwaldLdHVfdDNVdjlWanI3R1ZSNjBpeTYxdFlGYlU2UDExNVVrLUREUnJYbUlISG1MNDhQNEpDRkNaU0R5bHNOTVZQYkNfd0tsVGVVcTFzUzl1UkNDM0pLNUdiSg?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "Another victory for the ‘wait, what?’ community."
       }
     ],
     "nothingburger": [
@@ -138,53 +138,53 @@
     ],
     "world": [
       {
-        "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-        "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+        "title": "Experts say US strike on Cuba violates domestic and international law",
+        "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "A helpful reminder: headlines are not evidence."
+      },
+      {
+        "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+        "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "The headline is doing the most."
+      },
+      {
+        "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+        "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "This is the kind of headline that needs a disclaimer."
+      },
+      {
+        "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "Everyone is very confident. That’s usually a bad sign."
+      },
+      {
+        "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+        "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "Everyone is very confident. That’s usually a bad sign."
+      },
+      {
+        "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "Somebody just reinvented a mistake from 2009."
+      },
+      {
+        "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+        "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
         "source": "Al Jazeera",
         "tragic": true,
         "snark": ""
-      },
-      {
-        "title": "Basketball court set on fire by flares during Turkish women’s cup final",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "If this is the fix, what was the problem?"
-      },
-      {
-        "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "The spin is impressive, in a concerning way."
-      },
-      {
-        "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-        "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "The timeline is stressed and so are we."
-      },
-      {
-        "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "It’s giving ‘we’ll workshop it later.’"
-      },
-      {
-        "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
-        "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "This has the energy of a meeting that should’ve been an email."
-      },
-      {
-        "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-        "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "This is a great way to lose a weekend."
       },
       {
         "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -238,11 +238,25 @@
     ],
     "politics": [
       {
+        "title": "Alito and Thomas’s decisions to stay on Supreme Court loom over incoming Democratic Senate - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1lzTjJNM1VjcTRkZlFSWDB0WGZqQ0g5d0VUUlhVM1UtRG1OVkpIaWJpUXk3QWtqVUhWUjBzLXdHQjJpZUxzSkZ1MGJYREhRd1pGMHNfQmRSUFByUEx4Qm9YZk9zMEhWeE1TTDFGYWdQR0QtYTN0QWlHNTFvSTVzRGZueVEzNWpiQW5BRG1IeGN0MTRvcEVvMnVhWE9MM0twWVZwNEVTVmh3MkU?oc=5",
+        "source": "Examiner",
+        "tragic": false,
+        "snark": "We’ve entered the ‘walk it back’ portion of the program."
+      },
+      {
         "title": "Blanche approves FBI’s firing of agents who investigated Trump - Washington Examiner",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGl4SXFYVklfUGxVUHBEWHRveERoUkhfSmJtamIyMk90MkhjZGxNSmV0YTF3R3pMLUYxamJVR1BCU01NTnEybVllY1VFb1N2VnBxU2p1akVkNUwyZWUyYmdHcVJISmxsWXZzWjJfc3hhQmVRWXQ1S25FLTRFM3M4YnZUSGFnS3BEQTR0TGY5R19GbllmMGpnUlIxNFU2RUNlTTdmQUJFeXlnUW40LTRz?oc=5",
         "source": "Examiner",
         "tragic": false,
         "snark": "The audacity is doing cardio today."
+      },
+      {
+        "title": "Democrats’ $25 minimum wage would make America less affordable - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTJlbE1IMU9BVzRodUh0Ym9OcWN2V0Q5bDYxVXk5bk5QWDY3ZnBzeDdzcmFIQzJSRzdPa3pSYXFuUkRSSmVNNVFMNzJlZU1XWDJZSzh6bHR5cWZyNnQ0SmtObUlDY3A1SURDcWl3NHVRN05FVk1ILWJzM1VSU0NJM3BDWDJxR0p5bE02VE11MXo5ZlFydnJWMVVXX3ZRZnhYdXVlN19hcjRBOTJiX0VMRkJn?oc=5",
+        "source": "Examiner",
+        "tragic": false,
+        "snark": "They chose violence. Bureaucratic violence."
       },
       {
         "title": "Five offshore wind projects that have survived Trump’s crackdown - Washington Examiner",
@@ -259,18 +273,11 @@
         "snark": "The ‘sources say’ era continues."
       },
       {
-        "title": "Lauren Boebert announces immediate resignation from Congress - Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU9PSHRtdFk1ZGJyU3FlMGhvcWR6WkluTXhPSm91ZFRIbXZLblpmOHdtd2VxR3Zja2N0Q0Z1N3lMR1EyeW9ieFREWXltb1FldGo4Tk14OF9SQ1VhU2YxaDh2SzNLVGY4X0ZCNGRwa05NSnlDRWt2Y2lFRWtvMHpFQm9BYlZBMXdvMndQcWkxUldtaTllRVZ0dVl3TXByblRhQjJXUA?oc=5",
+        "title": "Sam Altman proposes federal agency to limit AI progress - Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHV2T19RUV9MY1h3R3dTanVxNDdhRkhlTG1WU3gwbEhnQ2VrQnNkT0pQcS1yRnhuRmJTWU9tcHpjdEtjV2pDdnlxcGxHdncyX04tMFlNNG1hYVpYaW1waWRnRElPRmJ2ZlhTeERuYmpyd3V6djBUVkcxODJiNWFqaVNseTdxanpUbkUxYm16cGtDdk1lM052ODUtX3BoS29aTC1wZkU0N2R0dGJDVG9vcmJqdnRQbm1WWFJFSjgzalhtTjNZVVFRMGZqMHAzNnZq?oc=5",
         "source": "Examiner",
         "tragic": false,
-        "snark": "The plot thickens, mostly with nonsense."
-      },
-      {
-        "title": "Social Security trust fund may run out sooner than officials say, Wharton business study warns - Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzNmZkVGNlptZFdmaDc0WTdZaFRpSHdtbldpZlRsYk5zUkhGS3ZYdWFsNlozdzRraDhxSGFzVVoxRTN2XzlQbGxSQm9fMHNBY0paWXAzcXFnazBZbDlfWlg5blhpNlQybVY4Z1pNeWNSSXpESHJQZUVkRGxFMkdDQXkwWW1oZUY4bDhINURiejktSTM1T296LWE1cjRKdVc4Z1Bz?oc=5",
-        "source": "Examiner",
-        "tragic": false,
-        "snark": "Ambitious levels of wishful thinking."
+        "snark": "Bold strategy. Let’s see if it survives contact with reality."
       },
       {
         "title": "What’s in Democrats’ ‘affordability’ agenda - Washington Examiner",
@@ -278,20 +285,6 @@
         "source": "Examiner",
         "tragic": false,
         "snark": "This is why we can’t have nice institutions."
-      },
-      {
-        "title": "Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt - Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaENtMy1vWmdmNTI5U2cyRE9qTndpcG5JTHRGbUFHMHEtVlNGNmtoZHlLd0hycWh3dXF3Uk1qQmJrS3NqejU3WnRpcC1NdzNfUGZTMk00Rms5VWlHZDVMMTZFSDVPX3FRWGl2MlIwNTV5aUZfRDB4bktCZDZCTGo0XzZUeFpfakJLVHJXYUdPYUJlQ2ZxS0o5Qzg2SC02SGVNcUI0?oc=5",
-        "source": "Examiner",
-        "tragic": false,
-        "snark": "A helpful reminder: headlines are not evidence."
-      },
-      {
-        "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5",
-        "source": "Guardian",
-        "tragic": false,
-        "snark": "We love a plan that collapses on contact."
       },
       {
         "title": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope? - The Guardian",
@@ -308,11 +301,11 @@
         "snark": "The timeline is stressed and so are we."
       },
       {
-        "title": "Reform UK reported to watchdog amid claims it harvested data from petitions - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnFZcUEyOXY4b0lRc0dxZUJtd200UXJ2ZlNJTzRxZDFWS01QdnFDOHJlY3pqQ3lMMldQVi1TTVllSTNoOFJUcFdLM19FMWZ5VHp2LTk0ZTdaTDhfTXZHcXU2QWVxbnRIWUtfQUNPOUhPVTBUcUpHQ3dDSTQ1TFRnWkZaNGszY2w5ekwyZ0ZnTWFMbkQ4bVBhTUQ0ZlB5S28wUGU3MmxzcDZfMzhNeXBhV0ktWk1BYzVhOG1hSHl3bTE2aDQ?oc=5",
+        "title": "Steel industry calls on UK government for £2.5bn promised investment - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0NJbkRVRVpTSzU2SDZraFVwcXBRQm5lcVZ3Yzh1UVpLU2RrWFpxWWhVUVdhMkVmMWFfNGdFcnQwQjRVSk13aXlWZEZLc1NlMGM5ZzdpUTBvRFVTOFR6eGExNlV4TExYZmhkVldpR25FSFdfZVgzOENuRldHS1dmanlGSDEzTW1FOXo3RXV3eDBoLXVydG9IeEpB?oc=5",
         "source": "Guardian",
         "tragic": false,
-        "snark": "A quick reminder: correlation isn’t a personality trait."
+        "snark": "Truly inspiring levels of self-assurance."
       },
       {
         "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’ - The Guardian",
@@ -329,27 +322,34 @@
         "snark": "Somewhere, a spreadsheet is crying."
       },
       {
-        "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGVJbVh4eVhHelJqZW9YRHA4OE5obHVGM2N0dnRBa2Nka3h4UHZQd0xRcU1NSnFIVXc4eFhoSEVNMkp5bHlZWXMtdXdkT3BWZlpSbXpOUXkydDUwM1QzajQ4dTBDMzRUSXhfOWlkV244N3RTRzYtc2tDLUtwWUJSODVOOHY2ckUwT2duSERHc0Zhd1diQlQ4Rmo5eHBXT29HR0dhbkd3QQ?oc=5",
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
         "source": "Guardian",
         "tragic": false,
-        "snark": "We’re calling it a plan. That’s generous."
+        "snark": "Everyone involved thinks they’re the main character."
+      },
+      {
+        "title": "US strikes Cuba: how far will Trump go? – podcast - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV8yV0Uzc1JfOWhfNzhfN2g0Z2Q3S0NMamxUTDlVdE9uMkJpVXBuYWV2Nmw0dVd6UkVXdlJuWTZQVjdZNVVvb1Mwekh0VXhSYWkwY0wySkNlZTktdlVYYnU2Mkl0VkwzZC0yZ1dvM3dmR0lTWENrd3B6anhhQTJEd2NZMFlwYW9rOWJic3psYjQ3cFhMTko4RDNGX3RMdVRuY3c?oc=5",
+        "source": "Guardian",
+        "tragic": false,
+        "snark": "This is the kind of certainty that ages poorly."
       }
     ],
     "markets": [
       {
-        "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
-        "source": "Bloomberg",
-        "tragic": true,
-        "snark": ""
-      },
-      {
-        "title": "China Plans Controls for Solar, Battery Output Capacity in 2027 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSSXdRLXV1N1FjNktweERkMEJIakNLV0RoamVFVmhkdzVodnpRQlJpdUs4Y2Vjc1BfYVJYeGJQN2xBeXdGZ0Zlc2RVeGRkaWlMcVdjczJSNDNMOGZhNW1XVnlCZWJKRnZjM1Nkc2s4MV9BRVlOUzZxRlJfTU5ueVpPZlJIRFNKcVp1YnllaEs4clJSbUFpeHY5ZEFDeW1RazBKelA4MWRkNA?oc=5",
+        "title": "A Money To-Do List for the Year, From a Reporter Who’s Spent Decades on the Beat - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDNQb050U0hHZkpIOHNtNzhvSVpiMmliaDFsUmRWbVBlc3FGa216RjFKNDl0aGhqTThKUktDQWxSbkE3U2hhS0tvdzRKN245R29iMWdUT0JObk5uZHdZUi1vTDdNZHZSY0UyN1FxSTBhMTNNR0diWVZUS19OOXdiTGctNA?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "Somebody’s lawyer just sighed."
+        "snark": "This will age like milk in July."
+      },
+      {
+        "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5",
+        "source": "Bloomberg",
+        "tragic": false,
+        "snark": "A brave new chapter in ‘we meant well.’"
       },
       {
         "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap - Bloomberg.com",
@@ -359,25 +359,11 @@
         "snark": "The evidence is missing; the confidence is present."
       },
       {
-        "title": "Four Blind Spots for Investors in Indian Stocks in 2027 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFAwVHdWclhlN2dNaWhtUnoxTnZtNFhsVGFRZHdlMXNoc1g5VkljR05BUjlNNHltQkpGcGl2dFU2S1RrdjIyT1VpQzNZZmJxLXFUUXdyYjkwblZUTWRZMXhZQldDYXlIT3R6TnhvOTVyZ1ZWZkR4YjUwRnhXMGgtVXlVVmk3UEVnRk83cFA2VlJCSHRLS0dXcDdLX0xJU3QtT1NBa0toWkhVT3NDR2c?oc=5",
+        "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "The narrative is sprinting; the facts are strolling."
-      },
-      {
-        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnJGaWsxaDZHa3hRdnB0cDVCNE1KektKS1JKeWNGLVBPX1JSajd3MWlpOUxGZEhHdnNqdjktekN5aGcxZjROZVV5N1ZmRFVsMzlvSlJEc1ZZTFZLUDlkNThwNkpiVGZrVjMtMDdsWlBnVU9iV1pkVFdSSzAzUGdDTDVMN1BrS0tQYWdrQk5Cb2w5QzVBNXN5TGpOcDE4ZGxXcUV6cTR4dzliM24ySEpfbENHWXQ?oc=5",
-        "source": "Bloomberg",
-        "tragic": false,
-        "snark": "This is a case study in how not to do this."
-      },
-      {
-        "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0pBMEVwcUhoYWNTUzNPNE1tSUs4S3hyZ2Rudm8tSW9Kd2IwZklUS0lZYmlYbmhnNFlkb0otM21ISmxHbXYwMm85RmhUWUMybXZjMkZYX2wzaDUtV1liRzVxcVZUbTNMWkluRTQ2d2lITkx1U1FhYjJ1SGNjb2J5OE5qUlgzb0pxdF9nZzFxaUM4SkRUWTJIUXF1UEI2QS12MTB6aW0wbDJubjZHT1ZVcnc1aW0?oc=5",
-        "source": "Bloomberg",
-        "tragic": false,
-        "snark": "Ambitious levels of wishful thinking."
+        "snark": "Somebody is allergic to straightforward answers."
       },
       {
         "title": "The US Economy's Consumer Engine Is Running on Fumes - Bloomberg.com",
@@ -387,6 +373,20 @@
         "snark": "A lot of words to say ‘we’ll see.’"
       },
       {
+        "title": "US Premarket Movers for December 28, 2026 - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVJOc2NncjRQeGcxLS1VUXRKbDRQU3pOMU9RWHJrQzV1MlRNaFY0cnRNV0hZckNQdVg3Zjk5SUY3dUktV1BTOTN5Uk5RaGp0bDhuMU52Mm9aT2VpUjFONmJJXzFMMVNNNEFfVjE3dV9lMVJKZ2RSZUY5MDVLME41cU51cGlPYTRlT25hcFR4VGVTYTNUVFRkUnRpR2FCSlFJZUpQcW92RzJVYnBaTHRtaUFmcy0?oc=5",
+        "source": "Bloomberg",
+        "tragic": false,
+        "snark": "This is either important or excellent performance art."
+      },
+      {
+        "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+        "source": "Bloomberg",
+        "tragic": false,
+        "snark": "They chose violence. Bureaucratic violence."
+      },
+      {
         "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
         "source": "WSJ",
@@ -394,11 +394,18 @@
         "snark": "This is a high-stakes game of ‘maybe.’"
       },
       {
-        "title": "Gold Falls Amid Expectations for More Rate Hikes - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhRQnlsLUQ0ZTQxZmZxVlRWQUJja0lKalJjVFBRdUhZbGl1eUVIOEJrODBBeEVRTDRuaHNqa3pKQVc2dlJBd3pjeS1PQ2M4YUl2dVlnVmhCVmFISnExXzRKbVdmRHNuNFBBSjh1cHQ0NS1Gak1jaFNrX1hlc3FGWXRlaWF1eE5YSktfR0hDOUEtZkRaWUtuZk9MdjRqQ2RNUGZuYWZ1QnU?oc=5",
+        "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTluZ1VHWXctcHFjNDhTSUFINTN0N1luTF9xQlllcWJlanVhb1F5NmgweEZCNHoyU09vZGxrVDFJNXZZSzhsN1g0d2JkY2tSa2UxcU4tRFlmNnBVMjlfVmhYTnRWbHZlbElpc1NKYUVuanoyWm5Qdk9oUXdWMmlGckY0ckxYMHVCaTRXM0l3YW1FX2gya2FIRUdlTXNSZWEzNXFaU0pB?oc=5",
         "source": "WSJ",
         "tragic": false,
-        "snark": "If this is the fix, what was the problem?"
+        "snark": "The stakes are unclear but the confidence is astronomical."
+      },
+      {
+        "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5",
+        "source": "WSJ",
+        "tragic": false,
+        "snark": "It’s a bold claim for someone with no citations."
       },
       {
         "title": "Hotel Stocks Mostly Up After Cuba Strikes - WSJ",
@@ -408,18 +415,18 @@
         "snark": "Nothing says ‘serious’ like a sudden rush to explain."
       },
       {
-        "title": "Oil Rises After Trump Says U.S. Struck Cuba - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+        "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
         "source": "WSJ",
         "tragic": false,
         "snark": "Somebody’s lawyer just sighed."
       },
       {
-        "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUZ1NFI2cFlob2tYdFRyaEdORUxSVlRDbXBxNm5MWHNrUUY4VzJ3SEFuOFl1ZWVHRkFISGNCTzc5R2RRbEwyZWRlWG9jdDlJTS1FR1VJNzNPUmlKS20xdnFUOWtYcWhnR0ZXRzJMdjh3UXV3NU1XdDNXWktFblZwZGRIbGw0eTdyUVY4VFJvTXg3WXJubkhXYUU5VWlBTzRYd2VLUFpfUklhVERxMmhpVEpn?oc=5",
+        "title": "Profiting From Wild Swings in Asian Markets - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0NrbzJsVFNfZGQ5T3czTWdBbDdGZk81TjExcTFwa1ItVkJBZDJXUHZ2UTU3Z1ZVS2d2UElIQ2JfeFYyVG5WMFpHVExobnNDczdicmVmQXlISDdaRGJzZmh6RWllc0k5ejcwUEp2YjdpbjZCOE1qTk8yTHRJQ0FVRlVjQm4xLUVjSFZKQTI5TUU?oc=5",
         "source": "WSJ",
         "tragic": false,
-        "snark": "This is not a headline; it’s a cry for help."
+        "snark": "We are once again speed-running avoidable confusion."
       },
       {
         "title": "These Chip Stocks Offer AI Rewards Without All the Risk - WSJ",
@@ -427,71 +434,64 @@
         "source": "WSJ",
         "tragic": false,
         "snark": "The vibe is ‘we tried nothing.’"
-      },
-      {
-        "title": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
-        "source": "WSJ",
-        "tragic": false,
-        "snark": "Consider this your daily reminder to check the fine print."
       }
     ],
     "tech": [
       {
-        "title": "I Give Up on Games",
-        "url": "https://ivysly.com/blog/i-give-up-on-games",
+        "title": "Check if Claude's trojan ran on your device",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "Truly inspiring levels of self-assurance."
+        "snark": "Another day, another ‘unprecedented’ event."
       },
       {
-        "title": "I'm Exhausted",
-        "url": "https://news.ycombinator.com/item?id=51083345",
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "If this is the fix, what was the problem?"
+        "snark": "Somewhere, a spreadsheet is crying."
       },
       {
-        "title": "Joining Thinking Machines",
-        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "We love a plan that collapses on contact."
+        "snark": "This has the energy of a meeting that should’ve been an email."
       },
       {
-        "title": "M4 Max on Linux: up to 2.8× the battery life",
-        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "Somebody pressed ‘send’ and immediately regretted it."
+        "snark": "The headline is confident. The details are shy."
       },
       {
-        "title": "Playing Chess with Astra and Fable",
-        "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+        "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+        "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+        "source": "Hacker News",
+        "tragic": false,
+        "snark": "A masterclass in saying a lot while committing to nothing."
+      },
+      {
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net/",
         "source": "Hacker News",
         "tragic": false,
         "snark": "Somebody just reinvented a mistake from 2009."
       },
       {
-        "title": "Pulling up the ladder, locking down the future",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "This reads like a draft that went live."
+        "snark": "The rationale is missing, but the confidence is not."
       },
       {
-        "title": "Writing Leads to Thinking",
-        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "source": "Hacker News",
-        "tragic": false,
-        "snark": "This reads like a draft that went live."
-      },
-      {
-        "title": "Enjoying GTA VI, or still holding out for the PC version? - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2g4X0g3VW94ak5ocFhST0psQk4wQ1FlUzNERkd2bERKLWg2ZGFndXJoVk9WZkM2eVBnX0NabU1CX3J1M2tWdHFQcTJ0SG00eHFCa1h5Ykt1ZktQMTBYV2o5dlk4QVNEOGJaQk5oRXFpVEJGcWg2aWV4NnRna3F0S2YwNnpGTXlXMnlHclM3OWpRZE4tQ0psVXF3?oc=5",
+        "title": "Amazon’s Echo Show 16 is the most useful smart display I’ve tested - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2RHOFZvRTJpQURKMnBXUTl0UW85ZHFrOUFWenhXQzZaemVpVUwyZFFxeFpVek5VcTI5N01GQTVMdGNGWE1ZaXZBWFdKREM2a3J5MUFtdUtvMDlOS0hDR2loU2FlTkVqbTFvSXVCRHV4S0lSTXJsU0ZKU0pMYy1ick9ENVhxdkZrbG84NENzODh6dVk?oc=5",
         "source": "The Verge",
         "tragic": false,
-        "snark": "Somebody is allergic to straightforward answers."
+        "snark": "Please hold while reality updates its firmware."
       },
       {
         "title": "Europe finally builds world-class EVs — but will Americans pay the price? - The Verge",
@@ -501,13 +501,6 @@
         "snark": "This is what happens when you skip step two."
       },
       {
-        "title": "GPUs had their moment in the limelight this year. - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWnRRTFVDSDRPWE8zb0Q5aGdSM1VRRWZfM0gtR2xiUVZBdXVfTHRUd1I2YnVIWUtxRllQSkFDT0xDeFNNb3dnQTJzNkRYQ2JJbWZYTkk3R0pYX3JDOW5rTS1VMHR5MGFQWEdWalVJZDRYVnhOb2pSNkU2U2gwajl0ei04MmcwUFc5eXZn?oc=5",
-        "source": "The Verge",
-        "tragic": false,
-        "snark": "Somebody is allergic to straightforward answers."
-      },
-      {
         "title": "How China’s EVs became an existential threat to the US - The Verge",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdZZlcxVy1JbUVFQlJOY3czYlJQWEZER3VlMUxPdDdoenZGMjZmWjVfZEVNUG1NTGdXSm5UQlZKaV9XUV9hWkxHRUI3d2daUzNSbVFWZHY4cmhQcDBMZEdIcXNfX2RlNElzS1B2bDFPWE9ZcF9qc0lrZVZYeVdNWkpXWEVfRnQwWTdqZ1VGTlg?oc=5",
         "source": "The Verge",
@@ -515,25 +508,32 @@
         "snark": "This is what happens when you skip step two."
       },
       {
-        "title": "Jensen Huang and the dark side of the founder myth - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN25jeE5BY1NJWE1tcmItV1lyd1lVcTBVdWVpMGRMMkF4dWhKcXBhWDVVSmJ3OTRrZldack0zaTBkYmJmeEdPbTF6RDZkWl9BcmhsYVQ0ay1STDVWYkl4LTF0bVowS2pud3IxRHhmUGNxZElJNjF0X2dTSHdHT01GU2g4R3gtcDNlRDdDOVZ3?oc=5",
+        "title": "I’m ready to hand my inbox over to AI - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa09peVI5bmxBZV9GdmxIQU5rTTR1bk1XOTJjdzBrWjZHTkRRTXQwSVpMX0JRMmxrLVVsVFJncGxZVUJvREYxNkpnY3FtVk9DNEtTc3VqZXItdzhBTjByRm9BcG0xTm5PdE1STkFmZlFxdXR5enJuX0QtU1NPTXpZT3dkQ3pSWU9TUjRnYmlla25BSk5mR0RuZkhnRDI1cUVtS2s2X1duYw?oc=5",
         "source": "The Verge",
         "tragic": false,
-        "snark": "We are once again speed-running avoidable confusion."
+        "snark": "A bold move from the Department of ‘Trust Me Bro.’"
       },
       {
-        "title": "One company says Congress just gave it a green light for deep-sea mining - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmtaZzJ3cmJRckNaUHBBZEViNjgzblF0eUxHWDgteDRDaFRBZFZ5VkpKUVZiZFRSYVoyT2ozTkhRa1AyYjgzanI4R0k0czR3OGVFNFFWQVVicTVUUzVvVkdEYUhJaTNHZ3p5V2dDTkVNbFVRZkNjOFlhWk4tYVQzVU10YTRqWUh5SFFkei1yUDNJT3pXU1dpU1lGOA?oc=5",
+        "title": "The AI race to where? - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmlyVDR2aG9UaFFsQUttcHNscy1fY3F5dHJJODRZUkY4UF8yVWp5VF9wZHdlWUJlWUtZajhoUkQ2NWZzRVZ0OUVBX1RvTTAwaEFTMk1GcXp2b1laemFlQ1VpTnY2ajEybjFEblV4Z0dYTGFOb1RQRTdrTlF5YnlRSER5RzFDT3Q1d1dXS2x5OUhZSVUxMzBXUQ?oc=5",
         "source": "The Verge",
         "tragic": false,
-        "snark": "Everyone involved thinks they’re the main character."
+        "snark": "Truly inspiring levels of self-assurance."
       },
       {
-        "title": "Volkswagen is the canary in China’s automotive coal mine - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUN3YVVjS1I0eXFJdm94YW4tUW95UllnQ0tGZFV4dHQ0S0xsM3p3LVJLWHlzbmxxdE5fckU0RGVZb2U1VWxvNjJydWQ2Q1RXOHk2bkNER1dmeUkwZjVka1lWS0oyS0tUYUx0QUNRTm1aNHBRV2FuWEVzbkxUYW9Tb1VaTkEyalZKUlJYak14SkhBYzN4cUl6Wg?oc=5",
+        "title": "The year AI broke our faith in the written world - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pbEJGYUVXdFlyZ1dPemZ6M1g1Rm5FNXFyQmk0RlhlakxsMDZIeTJZd2RodmVUU0V5S1lBeDBoNHhtUXVVX0ctTEhGMWR3SGxrbVEya3hUYVg4WlFSZlF1NHhwUC1uYzJMVHI0NUJR?oc=5",
         "source": "The Verge",
         "tragic": false,
-        "snark": "We’re calling it a plan. That’s generous."
+        "snark": "A bold pivot into ‘let’s just try it.’"
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGtKcTliYlNsUmo5VTFsd0Q1RGZRcUN1RXZJaVhIOW5xRjJBYXNjRlhBN2Y4RHRSNmNtcHVLV3hKbU5uaG5sekFQSS15a3NqM0dUV05aZFdCYkN6QjRiXzV5d2c0aXNwT25kUExyd3JhNWJicS03MUI5TlRIRlJzOWxYWTNTajloSnlVczB3dDN2Zm5PSERsUGhKSmF5MDFE?oc=5",
+        "source": "The Verge",
+        "tragic": false,
+        "snark": "The headline wants applause; the details want supervision."
       }
     ],
     "weird": [
@@ -552,6 +552,13 @@
         "snark": "The evidence is missing; the confidence is present."
       },
       {
+        "title": "Nutsubidze Skybridge in Tbilisi - Atlas Obscura",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYnQyNjNCaWpQMDlRcjFseHNwRy1LY1BMM0xRTzdJZV91OGZHNW9ycElBWXRfTy1SR3BrVFFCMW11SUJTbi01WlEtS3BRU3kzc3pTWUpjZzlHNDlmelFESVd2LTRqb2NnSU95R2RNWQ?oc=5",
+        "source": "Atlas Obscura",
+        "tragic": false,
+        "snark": "The audacity is doing cardio today."
+      },
+      {
         "title": "On the Road With a Relic of St. Francis of Assisi - Atlas Obscura",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNWGxnN0RXY2l6N1pEYTV1MG9reEdNei1yQlM4R3VJTjh0MDdGdDVrYk00WW4zRlpZNzFNVlVHQlg0MFZBdlRuRjVUcmNzVGd2Rkx1MWNOZFlSQk9YMm5qYjZydHc5N1g4clVJU2VobjdOM2tOWDFCcE16RzRtMDA?oc=5",
         "source": "Atlas Obscura",
@@ -566,25 +573,11 @@
         "snark": "The confidence-to-competence ratio is alarming."
       },
       {
-        "title": "The Grange Starbucks in Tumwater - Atlas Obscura",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pMHdkZVpKS3VhcGowWW9XNkwzTWE2QVRRcnluVGdJcEFDU2N3aTY5OUlUZzZ5Szd3cWNPWjNTbTQzMHFWTkY4SzdBQ3JiQ3Q5OGNmWVBWLXdDazBUWnBLTm1PVHQtRnd6ZlhoM2VkYw?oc=5",
-        "source": "Atlas Obscura",
-        "tragic": false,
-        "snark": "This is why the comment section exists (unfortunately)."
-      },
-      {
         "title": "The Top 10 Foods of 2026 - Atlas Obscura",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsdXJ3NFowMjhDUFJNUDBOYlRkd1BEYzF0UEJYRHMxQkdBc3ZYeUVBVTJYcHlMd3gwVWx6ZHpsMVlUYThhSHBOYkk5djlmZXlZeVFCdnVQYUhCRmRCRUhjWExfUG95Um9GRUZJejFHOA?oc=5",
         "source": "Atlas Obscura",
         "tragic": false,
         "snark": "A masterclass in saying a lot while committing to nothing."
-      },
-      {
-        "title": "Articles sitemap of 2026-12-08 - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9udjV6cTE2aDNFR1ZmblZDam5yVTRRa3FjLU9pQkVWbHhoUk9uZWNEdldrSklyR05UakdXSDFwVnhzZjBOVm1XZUhXQ1BRY1RFQ21oamdyZlc?oc=5",
-        "source": "Reuters OddlyEnough",
-        "tragic": false,
-        "snark": "Everyone is very confident. That’s usually a bad sign."
       },
       {
         "title": "Israel strikes Lebanon, Serbian elections, US data centers - Reuters",
@@ -620,78 +613,71 @@
         "source": "Reuters OddlyEnough",
         "tragic": false,
         "snark": "Being loud is not the same as being right."
+      },
+      {
+        "title": "Unusual pets - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UdlhKMnh5XzJWaXI3OHRNNUlIQmNMTTJrNmFUVHRka2NIbzRPSzh5TXhlU1pXbVZ6bnhHcmpDMFowV2VaQ1BlZmdvMEF2andsSEppeUlBc2NiMmNmZk40SC1yNmotSGhsT1NXMmoyUEM?oc=5",
+        "source": "Reuters OddlyEnough",
+        "tragic": false,
+        "snark": "The headline is confident. The details are shy."
       }
     ],
     "missed": [
       {
-        "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
-        "source": "AP",
-        "tragic": false,
-        "snark": "The ‘sources say’ era continues."
-      },
-      {
         "title": "Here’s what to know about the US military strikes on Cuba - AP News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
         "source": "AP",
         "tragic": false,
-        "snark": "The spin is impressive, in a concerning way."
+        "snark": "The explanation is doing parkour around the point."
       },
       {
-        "title": "Trump says he won’t sign chips export control bill but it will become law without him - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
         "source": "AP",
         "tragic": false,
-        "snark": "This is a case study in how not to do this."
+        "snark": "We’ve entered the ‘walk it back’ portion of the program."
       },
       {
-        "title": "Bunnie Xo says 'ironclad' NDA bars her from speaking about Jelly Roll divorce - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkNYYWlKSkxoQUxSOFBKaFdneXJEQTBhQ3BtYzc0ZUR6NDAyTTdTRDZ5VWpEQVV4TmxuWENjTHJZUTE5SXU1b25IMVFZbGpyVGJNZ0s0LVZTRXhLS29Ka0U3VU1TZ1hPUDljT2tOMk5Qdm1zVGZib0UyMTdtd2tXRzFVc1l6VHFkQVBhTk0yTXNHNFFZUlVOVnRB0gGfAUFVX3lxTE1IS1Q0YnNVSUEtVjBWSGpKQjVTeEw2b2lFOFFIZW0yQ3VuXzF1LUdHV1BEV3dTNXR4N0k0ZGJIdkVfVENPVEpyeEF4aGpUM1hNTVZ1WUdmc1g4aW1wQXZNVV9jYU81c3ZvYXg4WGY3Yk1EalNvUU1lSVk3bDh0Tkd2eGpLSW5Dc2Z5LUdoWEk2WE9LRFZqNEhlbjEwZS1IUQ?oc=5",
+        "title": "Americans flock to Florida as the Sunshine State prepares for new leadership - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZmF0TXRYRTg1Zl85TEdiNFBHMzBGTlNXRE85c3Y5YmJCRU04VTZwem14RHJ1MkcyUVJyYzlRZHZoNTN1NDVkZUFLd09oOWZIZFVGZjZn?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "This is a case study in how not to do this."
+        "snark": "This is either a breakthrough or a rerun."
       },
       {
-        "title": "Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5",
+        "title": "Bucky Irving states that he'll never play for Buccaneers again in latest cryptic post about his NFL future - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEs4dFowSy00ZHcyQmhyWFQ3eENvMXZzek8zeWRHMmRwdFZSbzlyWEU1T2p6bnpCQlJYNTlqOHVDNDFZaWRzeW9uSHpiRV9DN01HUi1nQUVpOGZRa2VERVluamVseHIxOTR2dkZYYlN2djVvb0hxQ0JDZXp0bnNnVkVHOUt4TjFMcjZsR2dzcmluRnpoWE9MZG1pemsxWWRaWkVhdXpBRzZXOGFEa0JZc0Y4ZThoQ3A1NUM3VXNYOA?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "Nothing says ‘serious’ like a sudden rush to explain."
+        "snark": "Truly inspiring levels of self-assurance."
       },
       {
-        "title": "In a Dallas Cowboys season filled with embarrassments, leaving game prep material lying around is among worst - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjhEMGNBWjdDMGNtVlRyejBHcHBaRTJHVXJIcUh5a2NBdW95NFVfT0lMMXozSDFBM0pBQkxlc0JtMk9PSFFIWDhtc2NjZzh2U0plME5CVWJYcVFQR0xEU1JkWjFuSVNsNjhROHkycThLZERfMTFsQzNSbXJ1a21QbXhUT2ZUUlJiOVZmUGtacGtrbWx4aGhqN3AyQlJQWkdnNklhRmRPNjBQVDRQTVJXS2wwQ2JTejZ2ZzBNRDNB?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "Nothing says ‘serious’ like a sudden rush to explain."
-      },
-      {
-        "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory' - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQdIBuwFBVV95cUxNZXhwVGVnbVB0N2ZuS3EyNXFuNHktUF9KS3B6YkJUSFJHSmtRYlU4UUhQYmItRkh0MFNNcnR4MVMtR1ZfdU9zYUZCcFQ2eFpyTnI2ZE9hdnNPOENMWnlIWkgtc2xjSmRwdVNmcDU3am5uUXdjZzdId0w2YTZ5aU9JYkNXT2h4U0tUTWNaUmRNMXNVMUk2c3d0ZVY1N3pGZkZKX2tXQWNySjREeEtkOHNJQXFYQjIxOUJBNVVn?oc=5",
+        "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2xWd0VrUEJQY09RazZORXdhekEzaEp5Z2QyaWNyc0hvTUF2RURveGlVMGFrZ2wyUG1BbFQtMTF3Q1I5SHhFRGRuNnJsMEo4YzczbGtTdXktbGVnYlR2Sl83VGpndnNRQV9vUFBIWDV4VFhSdE0yNXZ1TzFqNDFpOXkwa2t3ZDE5ZUtmeVFkU2d1LWRGMmtWeF9YZ0kzUjF5VFJKRFozdGNZeWRtS1p6d3JEc0lOeFJPRXpZUVRHb9IBxAFBVV95cUxQTWl3T2NqVHEyWi1BRXczU1V2TEphM2MweFBHZW1OaGdFVlVwZzJmMGgtRXJidzZPQmt3MzV3c1o4TGZ5U3d6ZEpjNGtVQXgtUDlkcS1acWdOYm1BVENkLVVVR2VYNUZpRHp2MmVvZXpvcEtaRmctcHNFUU9VT2ZQbk04eU41Ul85OHkyVHA3NTB1V2VQd2kyZ0hrd1BSaF9pWXBIdzVEOGhLVE5fYW9JTkZxbnJNNlFaN0pUcFhYOFdJSGdp?oc=5",
         "source": "Fox News",
         "tragic": false,
         "snark": "It’s giving ‘we’ll workshop it later.’"
       },
       {
-        "title": "We need to take Iran’s threats seriously, terrorism expert says - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9neVZRQVZwS2dOTjl2U3gzQXloenB0VUd2QnZxTE5XUldRVkZXRTFnQ0x2MndyTkVLejh1Q3RsZEFiZzk2TDBpTXlOLTFtbTl3MFJnY0x3?oc=5",
+        "title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcG1oOC0zc0J3Unc2b2VNLVNSN2FmUmQ4bG00ZlZJemNTMnZpTE9zWW9Kem1aZkdpeHA2MTVKcTVjOVRRTG4xYVMydGNrc0E1ZDB2aTY1Ylp3b3dnRzZMelNyMFlsX3pMTGtkeEU1TlhMdEEtWDFGQkQ4cHk4QjFXZ1BDQ0wzUWN6cXpzN2ZZT3FZdDBwYl9mVHZqaFhGbHJOdkpzYlJkYUkwR3J3WEVWV3F0RDlLUG9BcjU40gHAAUFVX3lxTE5IUGJSY2VURFN5WnRhU0Z5YWlyc2NJVEk3YlF2UUJ1dVFuV1RadkRkRW9IQk9iOTI4TmpTVDVyc2R1eXhBd0JoVHVMdm9jUFZVNHNreFl0UHJmUXVFaThOMlVSTWs1WXVNTFl0X1lQX2FrdVM3Wm1tVjdjUTd1ZEFGek9vV1RpcHgzSDU4TmNaQXZqUE5WcFA0YnhJWWxEeTVlMTJLREFuclJIOE9CdDVGMnJuMHhETVAwRFFaRTRUVQ?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "We love a plan that collapses on contact."
+        "snark": "This will age like milk in July."
       },
       {
-        "title": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnB4TnA5RDRjVDZNbjlHUlkxN1FpcFdsbjBtWVFwTHVFYUZKV3BDMEl2OE5zdVhZUlVTa3FMbUxZVWNsWW5ONVBnU0dzdGpnQzBpYVh3WWNuQnE0R1lBdC15M2d4b0ZILTZqZ3ZoV21kVXJJWjl4UG9SWmlrQzc3VmxwemZrUjVhVy1mcENPbHdTeTJWLVVzZHpZS2lMUXYwRWxGdnM0dW9fUG9KV1g5ZW40RXNFSWNJTV9Z?oc=5",
+        "title": "Jets’ fake punt showed same no-mercy approach Patriots showed them: ‘We keep receipts’ - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTM2RjBaVDBLZ29aU29nZ3lZdkN5QndSczI3RVB5dTRaNjQ5aExrM25BVUk1a1ZFSHZ3TDhFREQwRDVUeEFUX0p3XzdSS2VvM1NMZnVXekt5NWJIdlVWMVNTYnIzUjJDeUIxT1hHZ2JSeWdUazg1QS1abndYZ3phTkYtTU55U3cxLUxsOW40RDNMOEJqdXQtZ0ZlRExXWHc1enc?oc=5",
         "source": "NY Post",
         "tragic": false,
-        "snark": "Consider this your daily reminder to check the fine print."
+        "snark": "This will age like milk in July."
       },
       {
-        "title": "Cuban envoy to Spain condemns US strike, says Cuba will defend itself - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEhOLTRLNTUydk9FY0JLLWVGLUNSSzZjX3hWYmtVbnZNYWJoeXEwaGlldWVIU2Y1bmczN0czTk1ZT2RYTnFQbHJDb0N6RVJ5dlFXQmhtQ3ZiZWN3aGplU2ROR3hzeU5Vd0k0aHZrV1NzbGUxTDVnQzBLb0RRQ2JtNEJNUExnSXY2QWVvaWdxX3FSV2lVQTlGWmp1TFFfX3VlQXhuSjBPdUk1VVltSl96Mzd0WUc1OHc?oc=5",
-        "source": "Reuters",
+        "title": "Nick Sirianni hasn’t heard back from Zach Ertz after Eagles record snub - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHloRnp6ZGdEUkpvV1ZlWVJ5aUpoVGpIRlJlTk9FaU9MNEhRaXFCR05kbERYWTJ4WWhlSkJoOTZUelZFRTVQa25KbGpROE54cWhyanE1c3c1ME9Cc0FwU3haT1ZwdG51WlJvRERUSkwtNThqZ3A4VDJMYnB2UGRQSzlSY1JDTThHRXZzbHNDTG1TdVpqTnUzSTVtNGpGaW94dHlJQ1RYdTYxNzQ2?oc=5",
+        "source": "NY Post",
         "tragic": false,
-        "snark": "We are once again speed-running avoidable confusion."
+        "snark": "It’s giving ‘emergency’ but in a very optional way."
       },
       {
         "title": "Global equity funds draw largest weekly inflow in five weeks - Reuters",
@@ -701,11 +687,25 @@
         "snark": "This is why the comment section exists (unfortunately)."
       },
       {
-        "title": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
+        "title": "Hasina says Bangladesh barred her entry as clashes kill seven - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "A lot of words to say ‘we’ll see.’"
+      },
+      {
+        "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5",
         "source": "Reuters",
         "tragic": false,
         "snark": "We are all trapped in a pilot episode."
+      },
+      {
+        "title": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "A helpful reminder: headlines are not evidence."
       }
     ]
   }
