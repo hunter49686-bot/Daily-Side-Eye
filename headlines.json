@@ -1,17 +1,61 @@
 {
   "meta": {
-    "generated_at": "2027-01-02T02:42:39.432722+00:00",
+    "generated_at": "2027-01-02T09:38:35.804961+00:00",
     "version": 7
   },
   "sections": {
     "breaking": [
       {
-        "title": "Reuters | Breaking International News & Views - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+        "title": "In pictures: Ringing in 2027 around the world - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXlPTVgtaXJvamNoZEV4a0xQbXBHYW4xY1gxM20yQXl0Z0J0VFJzOWRSWjdaNGQyWG9tYUZMSElXNG5BMEFDYTdjdjA2a1poUy0yZHQ0T19vY0RKbWF2ZzV5cy1RQmVBSGlPeGJmOTItd3YzV0Y1MjBrNlFNVXlGN0w2SFZOZw?oc=5",
         "source": "Reuters",
+        "tragic": false,
+        "snark": "This could’ve been prevented by reading the room."
+      },
+      {
+        "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3p2Y3JHRnJXVE1PQUI5ZVBpQXpHU2N1aXF1N3RSNzBRenlmOW5sRjZFSWZjZkdCWldabWl4emxCY3QtUzJpMS1Fa2dwYzA2UzZPUXpNZHIzNzZjallaSnFBOVhUOS1BNjhpOTQtTzJOLTNMVG9ubTVjM1k4Z0NjUEgyTnVkeURHV1VFeWo1bXVRNnRpekFJbHNzX1M4Yk1NbkVSUWVET293YkF2a0tQRjRROWRvbHZxUlhlUk9Xa3VHVXlHWlhISHFQdENBMEtE0gHWAUFVX3lxTE10SGxCdEtkM2pFSGdmVWNiMEpNeklQQkJ5MGxUYTJLUzZXTjRqVFJsbFFNV1JicDJ5WFYxeUEwUElhUGduNnRSb21vSHFuWGNXaDBQRlRUR29LTW5HVFhwc3JLczZHaEstZnduc2pKVkJ5YmF2cjgyeUtaNDNMbDYxdlNoUEJXb2hWdDVtLXgwUWNzU2g1RFNCVXYzSk5EVFhxU25tNVItQlBtVmZHT2xyYlV3bHdHa2QzYzN3NnF3cXJ1bG5INUNKdzkyTkt3ajQxVFozeHc?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "This is a high-stakes game of ‘maybe.’"
+      },
+      {
+        "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies' - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "This is not a headline; it’s a cry for help."
+      },
+      {
+        "title": "Martina Navratilova, Riley Gaines react to Colorado girl being pulled from school after trans volleyball saga | OutKick - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWRlREtHT1p2UEdwOHNkTGxoSkJNWU1ER2R0ZmcxRjNYWnZrajdkNmw3TnJuczhINmo4RVFfUnZTdC1XYUpaY0Q1VWhqS1VRbmlXQlhpN29kbFQyOW5uNVF4VkFiMXVTS1dERVNSMEhpemVzZ0R2aWZ1SlJSWDM2RHh3V0Q1V01wNlVGNUFpbVNoelB0eDZqTjRwTXlVM1RKbHFseEhlV2o1cW11NGNCTFhzQ01pSHlUVFdHd0JrbGk2aEgwUEE?oc=5",
+        "source": "Fox News",
+        "tragic": false,
+        "snark": "This is why people drink decaf—less optimism."
+      },
+      {
+        "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "This is a high-stakes game of ‘maybe.’"
+      },
+      {
+        "title": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0FoVlhvWWVYajFfTldSZGtSLTlMcVdpS0kxaHc1M1dBN1dCMmRnVjlGMVc4dU5nZnlyTjR3V21IWnZiZy1HdzB5M3lxOVBHZFdUbmVmVEpKQTcwOUZWbElPeVZnelBBN1B0NHo0dkJZVzU3UjMtRU42dDFVaU90ZnVZUzdfT0lLWjh3eGZYWnlydUtSMXh2UGpfUHUwWmxBd1luelZqcnkxNDBuN0lTaUJJRGx0S2p3SUN3ZnZB0gHDAUFVX3lxTE5IRkh5cGlxRlpyWHVCUmF3MGp2M1E4VmExSDgwclFUdnBNUnpUSWcxZk1YMXQ1dVNDV25sZGFjTllQbmlFLWI4LWlJYUljc09xTkZ5U184SjlrbWxiLU5QcGliRnptM2U0SjFsZFRlbHUwYlFkaEp1TTFBVHpNWDZ3eV9EZnpkWTJnQm9CWmwwbndCalhKNVV2SzBrbmFrSnVtRTFDYkdmZjRnV0Z4bkVIenhHM051SDlzcG92bVR5UnJtaw?oc=5",
+        "source": "Fox News",
         "tragic": false,
         "snark": "This is either a breakthrough or a rerun."
       },
+      {
+        "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "The plot thickens, mostly with nonsense."
+      }
+    ],
+    "developing": [
       {
         "title": "Tel Aviv under attack after joint US-Israel strikes on Iran - Fox News",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RbWJNM0VlNjVVNzhYQ0huVFBScDNielNVRUNaZkoxQW1nMGExMjViWE9sQU85UUczNmFEZjdwbU8tXzNkSUVjcXpNM1pjUkpDS2hOaWdB?oc=5",
@@ -20,25 +64,11 @@
         "snark": "A bold move from the Department of ‘Trust Me Bro.’"
       },
       {
-        "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGo2YlRMV3dwal81TzBGUGFjNjhHZFRQSFNfcmZoUWlsT3V5akxjOU5rbF91ZUQzRXRaMVU5MTRGUDJrV1RZYmhaREg3dVpmeU9DNDVTa3RlTTNia3RmT1lpUFlKNFJLMVJFN21KRU1SNFREa3prazl5d2pOYUoyRG9TVktuYnA3VTFqaHluejJRVzRidmd3dFdaVVRzak55cXRYOEY1eWhIeW_SAbABQVVfeXFMTktxaEdzX3ZySmYtS3czNW9kdjRaazVHY19pelF5YXVrNTVIRksxSlRiaWgtMnJ6R0pwSDZtYWVhRS1jMVAwOTZNbEd6SDRjazViWktSRS14SnpaMUoxdG1BSEh2WlBnX3Q4UERVSzJUbVZJVG1ETTA1SV84TnpPWGxOWjNxQWZ0bVlIbGdaRWU4RGh4dTRXVlpiYXo1YjNBV0VabmtsT2gzUjd6SmE4SDk?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "This is a great way to lose a weekend."
-      },
-      {
         "title": "How the world rang in 2027, in photos - Reuters",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LWGZYRjFHUVBBNlptQ2RINnZmWDBYV1NkMUdMVzY5TlpQRTJsdlZuWFFxSEsySDlZMjJWNU5zbXd2Y0xjSzB2QnRocVYyQjNmb3dCcVpTY0Q3djRSSmFnaS0wdlE4NzlUdVBYU09qMjVHRUhSWGFNWlA3dw?oc=5",
         "source": "Reuters",
         "tragic": false,
         "snark": "A brave new chapter in ‘we meant well.’"
-      },
-      {
-        "title": "How woke Hollywood intends to butcher the shows and movies you love - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTlrYjBxb0xYYl9VY3E1NGoxS1BxaW5QeXZnZmtVaGltUndwc05XMzcxRFpkMy1hUWFoMFV3Rkwzbk01M2xsMUlYS2pJdUVQUUwzUGpSRkp5Vlh1bkFzM2k1ck5BYzFMRU5odTVTTl9LX2M1RDItQktnVkVzOVRpRWxqQTFXNWY0LVhwYXZ1TXpJUdIBlwFBVV95cUxPVXpGdFZ1cURzME11R1JhWEszb1VicUszNmI3VGFNMzN3UjN2aTd1eGtEVU5RWTJ2a05uN2pSdnFydDVBMkVaOXhzaEhIMWRSOF9kWm9SQjVsMlJhNEQ4NlhtOFNFbktNbEIweU1PY0ZYQkFFLWFoZDhNS0x2RkhaRHJIS2t0S3BGUjR2dVN0bXBlVlJ2ZHdz?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "Somebody is allergic to straightforward answers."
       },
       {
         "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
@@ -53,9 +83,7 @@
         "source": "Reuters",
         "tragic": true,
         "snark": ""
-      }
-    ],
-    "developing": [
+      },
       {
         "title": "Texas Longhorns favored over Wake Forest Demon Deacons in Rose Bowl postponed to Saturday due to weather - Fox News",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRVg1TVk5Q1dEay1HVDlUTGRBLW4wd2h0X3JkTkNNT2R2a185bDBxTjd6eUlNZGJaY3BYby1SSmVPb3RidnJUcDVNQmZta0tpRDY2VFIwbGtyVnNNLXRYRVY2SUFSWjlfbkEtTEhubjJ2U0FxZGJjN09jdk8xQWFmbDFWaUQwSUZDcWEteURCT1Q3OG5kbjh4eXdEakd1SGVNaTBtOHpaRGpUSkNZRjA0T0lTdDFjWV9PUzNuTGVR?oc=5",
@@ -64,46 +92,11 @@
         "snark": "Somewhere, a spreadsheet is crying."
       },
       {
-        "title": "In pictures: Ringing in 2027 around the world - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXlPTVgtaXJvamNoZEV4a0xQbXBHYW4xY1gxM20yQXl0Z0J0VFJzOWRSWjdaNGQyWG9tYUZMSElXNG5BMEFDYTdjdjA2a1poUy0yZHQ0T19vY0RKbWF2ZzV5cy1RQmVBSGlPeGJmOTItd3YzV0Y1MjBrNlFNVXlGN0w2SFZOZw?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "This could’ve been prevented by reading the room."
-      },
-      {
-        "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies' - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "This is not a headline; it’s a cry for help."
-      },
-      {
-        "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTY5Vk9WM215YWdSZ3FIb2VqcGlJR2VFYjdiRkhqRnd2RE5wZTJlbFZGMGVHbEdoTGhOQkZabllvdHNTbVNOZDM1QkNsYk1tcGtNZkp5aXd2cWd6VEcwcUdXc1VoeUtHQi1pQzZRXzBxVVJTUmtnSk9kYl9nRUhoQUFvTmpHczNnVXJuVElfdmlnV3VvLTJ2X2FsUzRGYllBSjlzMXhnVmI1NERHanFLb2M0V0MwdkR0NEszOTRNbHE5cFBZbDRFdw?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "This is why people drink decaf—less optimism."
-      },
-      {
-        "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-        "source": "Reuters",
-        "tragic": false,
-        "snark": "This is a high-stakes game of ‘maybe.’"
-      },
-      {
-        "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZG9jOUFxdFNFLTJQeVhoWFB0QllMTHZVSFhIc1RpT2J5RWJPS1ZMVTdPZ001b045R3hnY1poeHZLd0VBbVhhX29zWnptVW13ZFFqVE12eU1peHFXRzljYkU4b2JXNkMyQ1phSXVfVC1pWFdsakduZkxUOGgtV2J0RkZ2bUV3WXVaeFpHYVQ0UUxVRnBaempiLXdXd1o3ckwtN2VrQmk3YXBIdDZyVmVvMg?oc=5",
+        "title": "Mark Wahlberg admits past workouts made him a ‘crash dummy’ after string of painful injuries - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm1EYzFpTVdvTk80THl2WnRBWE9uZGhCc0NmOTRQaXpEZU5CUUphUzFHMVBJSHI0VkxhMl9iWHQ2YkplOE5xTlROM2k0bEtrMFpoYnIzU0ZrZmloVnk1UVlPZVZnYnliY1pQcFluVmFXMDhwUEcxbk1LM3pISFlJYW9IZXFQbS13M2NoTUt5NHZ0WXFXSVNzczV0THhsRHppTXFhQ0I2UFBEVnZhNGVvVkdmQTY4NmtRRXdfQW9JRmXSAcYBQVVfeXFMTlRkNFIzdEtuZ0t3QWUyakdESEI5cDNLUlQ5VnRmSU1JRjIzUnFlWlI1SjdheFl5ZWE3THBzV25VRGxTb3ZnNy0xZGMwSTVSQzhxcTltN2p0cjF2SF9HZWZFVFdwRGFFVWt3SjdNYzJhaUoxRldPM2tONHMzTkhScXM2VlVtSVltTmlFUG5iRUtLVFZ5LThsdFZVRmpOOFBQd2JjdHZWWGlnYjJMeVMydzFadi1CWHRNSFpEdzF2RGxVOV9qUWpR?oc=5",
         "source": "Fox News",
         "tragic": true,
         "snark": ""
-      },
-      {
-        "title": "Archaeologists unearth mysterious figure buried under city tied to Apostle Paul - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGRTQlJ5U2RrVkZzN3Q0R3Nzdms0TEd3ZkJ5OVBwMjhwcHNZZjJleWg5R2s3VmZRc0hXeV9nZlFEcjBndkJwTy1FX1JPaEw2QXhtV29tVWtVRmpyT3NwczV6ZlBIcEh4aTJkUmdTZVRMYnJMTmJCbWRGcDFjMTU5bzBKcVJDd0VZdDB2dFBrNVZ6NHNUTm1Db3VfNjZyRUxfTGZF?oc=5",
-        "source": "Fox News",
-        "tragic": false,
-        "snark": "The narrative is sprinting; the facts are strolling."
       },
       {
         "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025 - Reuters",
@@ -120,71 +113,70 @@
         "snark": "Somebody’s lawyer just sighed."
       },
       {
-        "title": "S&P 500 advances for 2026 despite losses in final four months - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-        "source": "Reuters",
+        "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTY5Vk9WM215YWdSZ3FIb2VqcGlJR2VFYjdiRkhqRnd2RE5wZTJlbFZGMGVHbEdoTGhOQkZabllvdHNTbVNOZDM1QkNsYk1tcGtNZkp5aXd2cWd6VEcwcUdXc1VoeUtHQi1pQzZRXzBxVVJTUmtnSk9kYl9nRUhoQUFvTmpHczNnVXJuVElfdmlnV3VvLTJ2X2FsUzRGYllBSjlzMXhnVmI1NERHanFLb2M0V0MwdkR0NEszOTRNbHE5cFBZbDRFdw?oc=5",
+        "source": "Fox News",
         "tragic": false,
-        "snark": "This is what happens when you skip step two."
-      }
-    ],
-    "nothingburger": [
+        "snark": "This is why people drink decaf—less optimism."
+      },
       {
-        "title": "Jay Glazer claps back at fans’ assumptions of vacationing with Sean McVay’s wife - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWZ1NDg1c3VKMTR0RE9uWmRzTmFPVGZfV0xTZVZxOUMtNUc3VHhCVW1SQlFTLUs1TWJNeEd2ZHNHNlI2MzdCcDVKUkNZTWtQMkJjajJNYzFDcnAzOGRaOTJ1VHJDTXJVUVh1NmVQV3NpLXd2MXU3RzlIZ0RQZHdLVU1wdmNBMHJaalVicW9KeFN0R0pscVAzR1Fn?oc=5",
-        "source": "NY Post",
-        "tragic": false,
-        "snark": "We regret to inform you the plot has thickened again."
+        "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+        "source": "Reuters",
+        "tragic": true,
+        "snark": ""
       }
     ],
+    "nothingburger": [],
     "world": [
       {
-        "title": "California hit by flash floods on New Year’s Day",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "We are watching a plan develop in real time. Unfortunately."
-      },
-      {
-        "title": "Explosions reported in Tel Aviv and Jerusalem",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "Somebody’s lawyer just sighed."
-      },
-      {
-        "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-        "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "Being loud is not the same as being right."
-      },
-      {
-        "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-        "source": "Al Jazeera",
-        "tragic": false,
-        "snark": "The details are here to ruin the story."
-      },
-      {
-        "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+        "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
         "source": "Al Jazeera",
         "tragic": true,
         "snark": ""
       },
       {
-        "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+        "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+        "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
         "source": "Al Jazeera",
         "tragic": false,
-        "snark": "Ambitious levels of wishful thinking."
+        "snark": "The strategy appears to be vibes and prayer."
       },
       {
-        "title": "Uganda’s Mount Elgon families fight to keep their land",
-        "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+        "title": "Iran pledges military response after new US-Israel attacks on key officials",
+        "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
         "source": "Al Jazeera",
         "tragic": false,
-        "snark": "This is a strong argument for naps."
+        "snark": "Somebody’s about to discover consequences have a return address."
+      },
+      {
+        "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "We regret to inform you the plot has thickened again."
+      },
+      {
+        "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+        "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "Somebody is allergic to straightforward answers."
+      },
+      {
+        "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "The spin is impressive, in a concerning way."
+      },
+      {
+        "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+        "source": "Al Jazeera",
+        "tragic": false,
+        "snark": "This is a great way to lose a weekend."
       },
       {
         "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -194,11 +186,11 @@
         "snark": "The plan is simple: pretend this is fine."
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "tragic": false,
-        "snark": "The timeline is creative, in the worst way."
+        "tragic": true,
+        "snark": ""
       },
       {
         "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -208,20 +200,6 @@
         "snark": "Bold strategy. Let’s see if it survives contact with reality."
       },
       {
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "tragic": false,
-        "snark": "Nothing says ‘serious’ like a sudden rush to explain."
-      },
-      {
-        "title": "Inside Havana shipyard targeted by US strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "tragic": false,
-        "snark": "The vibes are loud, the facts are on mute."
-      },
-      {
         "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
@@ -229,11 +207,25 @@
         "snark": "A helpful reminder: headlines are not evidence."
       },
       {
-        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "tragic": false,
-        "snark": "It’s giving ‘we’ll workshop it later.’"
+        "snark": "An exciting new chapter in ‘avoidable.’"
+      },
+      {
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "tragic": false,
+        "snark": "A brave new chapter in ‘we meant well.’"
+      },
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "tragic": false,
+        "snark": "This is why the comment section exists (unfortunately)."
       }
     ],
     "politics": [
@@ -338,25 +330,32 @@
     ],
     "markets": [
       {
-        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg.com",
+        "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUE5VWwxMXNldllHYXZfaHQwOVhDakpaRHpBZlIxVDJCSHVNSi1qQkdnNkxVTVBfRlpyQjdWT0JvOEMxQjhsYVZpdGVybE02R2VDOENIMnNwbi16QXlpbUl3MzFfbmNaNWYwZDBpSEt3VmdaU2o0SjhxMlJCUzdkZWZlUFZRYUI4UzhSRE9NWXljNEZtdjZJdWxnM1hQSmw0QVFrNVZfRm5fYTExYU0wWS1vbw?oc=5",
+        "source": "Bloomberg",
+        "tragic": false,
+        "snark": "The headline is doing the most."
+      },
+      {
+        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "Somewhere, a spreadsheet is crying."
+        "snark": "Somebody mistook a hunch for a policy."
       },
       {
-        "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy - Bloomberg.com",
+        "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczlBb3JKQjVmS040VUs5NGRkM3ZqLU9lVzVfa3Fmb01STlRWZ0RwQ1VTc0Njc0tER3FuRUlBaGk1YjVfZl9Rb3RkSEtKSjRITmVBR3RlVlU2NGxRNEszQ1RWaDV5ZHJyR3lXT2laWlhkZVR0d1FLLW15OEtualVpQ29qS2hPVnpxZ2dDZkhQb1MweGxfMmVnNUp5dWxhUEV1bDdRUkdMSnNwOVRYb0RaR0R1c1N3cFdhS0JBUFNMc2ZvNVBXWlQw?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "Somebody pressed ‘send’ and immediately regretted it."
+        "snark": "It’s giving ‘we’ll workshop it later.’"
       },
       {
-        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg.com",
+        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "This is a strong argument for naps."
+        "snark": "Truly inspiring levels of self-assurance."
       },
       {
         "title": "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg",
@@ -366,25 +365,18 @@
         "snark": "This is what happens when you skip step two."
       },
       {
-        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year - Bloomberg.com",
+        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDk4bGR1X01QaXVfc2NSbS1JVHB1TGFwSzAyZGN3c0ZjUzlwZGVZSC1ZYlJqbmd4dkVXSzctNGFXeU1ndzY0VFZ6UWFybEVSLTkwYWVxdVJmM2p5a2g1emFPdFJsLUZHcXFZcmd6ZmhraEM1Zko2ODVvd3daM08zQ3k0bGVTMEUxUXl6ckpIdk1sMjJnb0Vua2RidnBtMVZsaVZLYld3RmJSMHJCYWptZGRDOHg?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "Bold strategy. Let’s see if it survives contact with reality."
+        "snark": "This is what happens when you skip step two."
       },
       {
-        "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-        "source": "Bloomberg",
-        "tragic": false,
-        "snark": "This is a great way to lose a weekend."
-      },
-      {
-        "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg.com",
+        "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
         "source": "Bloomberg",
         "tragic": false,
-        "snark": "We love a plan that collapses on contact."
+        "snark": "A bold move from the Department of ‘Trust Me Bro.’"
       },
       {
         "title": "Copper Jumps After U.S. Imposes New Tariff - WSJ",
@@ -401,18 +393,18 @@
         "snark": "A quick reminder: correlation isn’t a personality trait."
       },
       {
-        "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
-        "source": "WSJ",
-        "tragic": false,
-        "snark": "We are watching a plan develop in real time. Unfortunately."
-      },
-      {
         "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty - WSJ",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW82aHBCUnhGT250X3FaeUpmeWNlTVkxeXphQ213SXVtNkp6ZUdueVlmWXI2UEVIYXptWDVsODg3aGdnRDJvcVdDMkNhSlhyX1JreWhYRWs0UFFBU295QWprdkI1bTlhNXJuVDlSRXNQS0ZTbXZ4ZEN0SjdCOC0zUm1Vajl0VFRhcWxZNE0zVnR3dF9nbnExMTVHY1EyMExVTGkxeWdxU1JmWG5MV2s4cWVXN2hQbGYx?oc=5",
         "source": "WSJ",
         "tragic": false,
         "snark": "This will age like milk in July."
+      },
+      {
+        "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
+        "source": "WSJ",
+        "tragic": false,
+        "snark": "This feels like a subplot that escaped containment."
       },
       {
         "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note - WSJ",
@@ -438,11 +430,18 @@
     ],
     "tech": [
       {
-        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-        "url": "https://www.petervijeh.com/projects/iran-strike",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "Please hold while reality updates its firmware."
+        "snark": "Reality called. It wants its narrative back."
+      },
+      {
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+        "source": "Hacker News",
+        "tragic": false,
+        "snark": "The headline is confident. The details are shy."
       },
       {
         "title": "Ask HN: What tools are you using to avoid AI lock in?",
@@ -452,46 +451,32 @@
         "snark": "Everyone involved thinks they’re the main character."
       },
       {
-        "title": "OpenAudible has been discontinued",
-        "url": "https://openaudible.org/",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "The narrative is sprinting; the facts are strolling."
+        "snark": "If this is the fix, what was the problem?"
       },
       {
-        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-        "url": "https://ooopsie.dev/",
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "url": "https://font.subf.dev/?v=8",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "The rationale is missing, but the confidence is not."
+        "snark": "The details are here to ruin the story."
       },
       {
-        "title": "TRELLIS.3",
-        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "A helpful reminder: headlines are not evidence."
+        "snark": "The headline is spicy; the details are plain oatmeal."
       },
       {
-        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
         "source": "Hacker News",
         "tragic": false,
-        "snark": "A helpful reminder: headlines are not evidence."
-      },
-      {
-        "title": "Vim flaw allows Linux, macOS command execution when opening files",
-        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-        "source": "Hacker News",
-        "tragic": false,
-        "snark": "This is what happens when certainty outruns competence."
-      },
-      {
-        "title": "2026’s biggest power play - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUxQQ3BNcGRhajNKVGl6Tm9CblBaa1JwOXBhTHA2VXJhQTIzNk51ckRmNVIzT1hINTNMOGE4Tkx1Z1FTeV83SEw0QWNRY2ctRlFkS1NXd3lucFc2cFd6MnZ1NF9sdzhQMmZnODhrQy1jN2IzSVdNZEZpZTNvOVpscC1GZTBpM0VVTkVNbE1xNHN3eDhvT2pZNE1B?oc=5",
-        "source": "The Verge",
-        "tragic": false,
-        "snark": "The rationale is missing, but the confidence is not."
+        "snark": "This will age like milk in July."
       },
       {
         "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party - The Verge",
@@ -506,6 +491,13 @@
         "source": "The Verge",
         "tragic": false,
         "snark": "Somebody is about to ‘clarify’ for 72 hours straight."
+      },
+      {
+        "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+        "source": "The Verge",
+        "tragic": false,
+        "snark": "High drama, low signal."
       },
       {
         "title": "Google’s Gemini AI code breach is being investigated by the FBI - The Verge",
@@ -529,11 +521,11 @@
         "snark": ""
       },
       {
-        "title": "VW’s first EV with Rivian tech will be the ID.Up. - The Verge",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS01zSmxkY2Y2SmUzSVpVeXJPanhBSE9QQVlmdXNHU3dWTkIzUkM1SURHOTkyZ0RiSU5fN2tYcjd4NjY2c3NOaGtVNDBYTElidEJmNDVGU2V0WDlSLWdpTXlwanE2d0FrM3hoQWFtNzdSLWVYY2Y3U2ZhX0R5RmlhaHFyVWV6cF9icVc3UFZFYU1sOXNaU3pqaGdoVQ?oc=5",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdllwWE1mNWhtU2V0R0VvRVIxc25zRDM1dnpFMjBHc0lCTVpkaG9VVHlYdTZITzB5MFBJXzllYm1faE8zWWs3ZXNuMzlPQTdlamFUa0Y0YnpMakRjMDJnVkRGVEhVR0ZYZ2p5Sk42TXRCSHhQWTlWNmNxbmVNbUkxUUZWeXBGQXUt?oc=5",
         "source": "The Verge",
         "tragic": false,
-        "snark": "We are all trapped in a pilot episode."
+        "snark": "If this is leadership, where’s the adult supervision?"
       }
     ],
     "weird": [
@@ -543,13 +535,6 @@
         "source": "Atlas Obscura",
         "tragic": false,
         "snark": "This is why people drink decaf—less optimism."
-      },
-      {
-        "title": "David Bowie Standee in Čakovec - Atlas Obscura",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2S3A3eGdUUi1wY0F0dXcycHdVaEd6clQzTHVmdlM1NXN6NXdhNzB2NUVmX3lGS184Zl9ici10aVpmeWpYOTljU1VqZXFQREFoZ0NaWVFqei0zNnJnRWtWYzdvZmUzc2szM0tnWVM2VFJteGFw?oc=5",
-        "source": "Atlas Obscura",
-        "tragic": false,
-        "snark": "This has the energy of a meeting that should’ve been an email."
       },
       {
         "title": "Kinder Downfall in High Peak - Atlas Obscura",
@@ -566,6 +551,20 @@
         "snark": "The headline is doing the most."
       },
       {
+        "title": "Robert Rowley's Art Deco Tram Stop Shelters in Leicester - Atlas Obscura",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kbVlHYUpyY2s4ZGNvT3NyeTBKRE5iMWxnRURjUGF3VU9FanpGZ3UwOUN4NnM1VWJDdWlRcEZqbG90TjVweDlkQUdBYjhMZ0I1emZ6X2dDRkFYVDRrZ3NDWGh2N1NWWmRWUERoUFhZZG5jNVZUUHBSQ1hB?oc=5",
+        "source": "Atlas Obscura",
+        "tragic": false,
+        "snark": "The plot thickens, mostly with nonsense."
+      },
+      {
+        "title": "Salt River Salt Deposits in Salt River - Atlas Obscura",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ycDZlTUxCanFqYTktR2pGMkx6U2syWnZETzVJQTVhcHQtbzA3T1J5UE1feGc1NFprMjl0cGN0QU1aOHNkUW5yeUN0Vkd0aUx5blRudkp0bWNZRmpqai1fMGZlODY1TkxMc2NjeQ?oc=5",
+        "source": "Atlas Obscura",
+        "tragic": false,
+        "snark": "The plot thickens, mostly with nonsense."
+      },
+      {
         "title": "The Silo House in Berlin - Atlas Obscura",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaTRqYkM0dzZPQUx0SFBLN0c3NU83a0ZlVFc5ZG9GSHpkNUR2WHFjeE9NYkhkd29mVFZVNlhnMjM1UGRKTUxIaVZqMm05aXg2eUdERnVfbDVSaldWZEZZ?oc=5",
         "source": "Atlas Obscura",
@@ -573,25 +572,11 @@
         "snark": "High drama, low signal."
       },
       {
-        "title": "Things to Do in Paris (2026): 213 Attractions & Hidden Gems - Atlas Obscura",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUjlYRFVVLTR0MFZnN01BUTVZd0RMRGFkUTlmOXJsX2VkbDRsRDZSVFJvYmJuZmZzMmk1MXp3ZFV5eHU2c1JVOTRGWEpQRkZSUDJnZjNmUzJaLW9fVXdTdS00LWI?oc=5",
-        "source": "Atlas Obscura",
-        "tragic": false,
-        "snark": "A quick reminder: correlation isn’t a personality trait."
-      },
-      {
         "title": "Europeans take the plunge into chilly waters on New Year's Day - Reuters",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Nmx2NGFicVNXUk1BMmJtVmFfcVdrV19MVGU0RmpjU0VTNTJSZ19UWnFjUUlvZU9aZEZ2dzkwZTJFa0luMEs1THRLWm5sNmNyMTV5ZlpPQlVZbzYzbjY3cGdvQ2hDdDF5N3dIdTlrUV91QmRpVjl3Nk5GYlhWeDQ?oc=5",
         "source": "Reuters OddlyEnough",
         "tragic": false,
         "snark": "The vibe is ‘we tried nothing.’"
-      },
-      {
-        "title": "Oddly Enough - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBydHhQZHdJUC1KLXRSOXRNS2pWdVFoUEhiX1pCZURwQURfQ2FaeHpYblpBdHhwQnZ4b1Q4UHhDZDNWMVdVZUc4RnRzNF9EZUd3SHpaclJaclV3Y2Z4dU1XUzN1SW93ZHc5OUQ0U0hETGs?oc=5",
-        "source": "Reuters OddlyEnough",
-        "tragic": false,
-        "snark": "They chose violence. Bureaucratic violence."
       },
       {
         "title": "Oddly Enough: India - Reuters",
@@ -606,6 +591,13 @@
         "source": "Reuters OddlyEnough",
         "tragic": false,
         "snark": "This is a strong argument for naps."
+      },
+      {
+        "title": "PODCAST: The surprises financial markets may spring in 2027 - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNE93ZmRna1R3QTYwc1dnVWlZZkx3d0FOR19ON0tueU8waWZEbFhMcEtpRDg3S250aXhEN0h1UmhXRDU5aUJWSm5EUHdpcDI0Z1U1SUV2aEotLXRCZnFISlhLY0puYlVKMVV0NXp1b2NEeS1sNEx2VGRzVWhWMUk4b2FoSXlmSjFDdlZrZFQzTzh4UzdoR2E2WkFoRHVveTF3MGdj?oc=5",
+        "source": "Reuters OddlyEnough",
+        "tragic": false,
+        "snark": "The audacity is doing cardio today."
       },
       {
         "title": "Reuters - Reuters",
@@ -624,13 +616,6 @@
     ],
     "missed": [
       {
-        "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-        "source": "AP",
-        "tragic": false,
-        "snark": "This will age like milk in July."
-      },
-      {
         "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
         "source": "AP",
@@ -638,32 +623,39 @@
         "snark": "Another day, another ‘unprecedented’ event."
       },
       {
-        "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California - AP News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
+        "title": "New Year’s gunfire leads to deaths and injuries across the US - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
         "source": "AP",
         "tragic": false,
-        "snark": "Truly inspiring levels of self-assurance."
+        "snark": "The timeline is creative, in the worst way."
       },
       {
-        "title": "Canada is the real trade bully — and K Street is helping it fight Trump - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFdFaFJOS3NLVENXUEpOa0VndkxkcnZLNVV1alg3cXVQUmFCcS05d3l3MzU3NE9fY3RVMGw1cXBjZW5ZS0ZZVTgzRmMxV3FMMVdac01od0JkSWdIUzI5TWNCZW1fZ0JiRUJPOE50QUhYQWpKblpodjM2QU12M2pMMlRITVczVi1aMU0yMdIBkgFBVV95cUxNRlZGSXlJWDc4QUswSEEtb0hBbXoxdEtvU2gwRWZWZjlXaXBLSDZ0LVhYZ0UxQlBzQkJqeXhteFloYUZsSXBTVXI0S0RZdk9hcXYxdGVYblVaZFJIaTVMUm9hVjQzemw5aVdqMmhDbDctX2hjYTJTSHhGS1lYQjB0S2Y1SnNvVTlwcFJ5NUlTc1RqUQ?oc=5",
-        "source": "Fox News",
+        "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+        "source": "AP",
         "tragic": false,
-        "snark": "Somebody just reinvented a mistake from 2009."
+        "snark": "It’s giving ‘we’ll workshop it later.’"
       },
       {
-        "title": "One of the best players in the NFL is somehow not a Pro Bowler and fans are rightfully disgusted and appalled - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3ZIWVVZY2hOX3lXQUdrM1lSYzB4QU1peHRubUcxcUxZUk1OVWtzN1NLSUx2dHhveXFMVTJyeWNkZEtZZlNORTgwVWpfQm5PcHp2dnVQSkNsOHo0ajRZcjBpcUJLSGxscXZ4OWsxMUstY09WcUJlUWNKSXJpSWNLX2FyMTZlbXo2blBFUWpHdFA2VWx5LXZtLWpNUDhsTFhlU19aNHhqSHlodmp2cl9SeENFcGlJaVdV?oc=5",
+        "title": "Georgia Bulldogs' dominant defense makes them the team to beat in the College Football Playoffs - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2Z4QXBoZDc3YlFQbTZid0FmajNsN3NtcGg0RnZvbXl4UkFDVFR0djg2Mjh5ZVBDdHpMV3BNc1VGSnVZRzZqTmlSTGxTSTBLdXlVY2MxaWRvU2JnRjVQc2swc1VYdHNLbnpmWVc0bVdRdVRUTnl2TnBaMVhlRGNOeUpFd3ZreFVreGxQaGFQSzMwRTNqSDhyckxUdVhoZHZHUEVvQUhDekJJd3FNUm42ZGZsVkstMGdHMWltbQ?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "The explanation is doing parkour around the point."
+        "snark": "High drama, low signal."
       },
       {
-        "title": "Powerful pharaoh's true burial chamber found hidden behind rubble after 4,500 years - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbE5XME9vcElIQTJwT01UWG1VdG9uX2xCZkMwekNIczMwTmFnelpuVWtwX3Utc3FWaFJmVHg2LU5MXzY5aVlRRVJRcjZYajVYbnZDZUt4MnNoeUZESjFtNVNxS2Q5UkQyZHF5eFVpSHlBc1M4NU9ZQk9zcVpwU3dlR2RWdlVBTEJRV0tISHRYclN2ajRBcTRlR3FfZ2Q0YTDSAaQBQVVfeXFMT0hBcHJYMXR6c2k3VThYalluZ1BJMmN5NjlubW5HWEVmTy01ZkxGM2VWc2s5dzJ1RjRwSlR4MWxaZ2JET09waVB3MjNLQWNHOG1mOHJxbTRTZ29HcWh0Q1RrQjlJWTRhSHhzVVRfWmJWR19ldXlyMlVjcmdUZzY2ZUgzTm1faXJkZ0FKM2NvZGNka1kwcVd4ZG94cUo4ZXBJRFg2TTk?oc=5",
+        "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZG9jOUFxdFNFLTJQeVhoWFB0QllMTHZVSFhIc1RpT2J5RWJPS1ZMVTdPZ001b045R3hnY1poeHZLd0VBbVhhX29zWnptVW13ZFFqVE12eU1peHFXRzljYkU4b2JXNkMyQ1phSXVfVC1pWFdsakduZkxUOGgtV2J0RkZ2bUV3WXVaeFpHYVQ0UUxVRnBaempiLXdXd1o3ckwtN2VrQmk3YXBIdDZyVmVvMg?oc=5",
+        "source": "Fox News",
+        "tragic": true,
+        "snark": ""
+      },
+      {
+        "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORFdDYm9mWVlvQzV2bWV1NTBVY1ptcGxEeVdtU0tHalM1ZkxGQmpOS2JhWlYwMTVVc3NFWnJIREdSd0JsZjA4akdBVHJMd3pfbl9RYzdYMnVTMzRYcFlYMTBVU1k2TmdZZHdqSWRxaS1tcThCSGUzQkVfemhRRUZkZU1IcDlkTW9iM1FKREpPVngzWFFwMko0RmR5Y0N4dmxSVHBCaXlYRkRVT2xNNXBqUThabHR6Z9IBuwFBVV95cUxNMkVfMFBzZExySmtDbU9pamR3LS1WUUViem1TWmRmM0VQU3FQS0k3NWFCekJuVE82U21xS2xBeEtXcFFfRGpVLUZIRFJYNE50VWZacXFzZEZOdEdXYU5QZUpPR3Q3S0U4UmVRcnYwTVZmcnVXZUdPd1V4SnB5NzFXQ3JNWVZTQ3VZYlBPdUlIV0xqbUF3NGN3TFNET1VpZW1ISlVDZmxub0tVNDhGZHhucHdXRjFsaHgtTHRV?oc=5",
         "source": "Fox News",
         "tragic": false,
-        "snark": "Somebody’s lawyer just sighed."
+        "snark": "It’s giving ‘emergency’ but in a very optional way."
       },
       {
         "title": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks - Fox News",
@@ -673,13 +665,6 @@
         "snark": "Everyone involved thinks they’re the main character."
       },
       {
-        "title": "Exclusive | Trump expected to green light more strikes on Iran: sources - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDNWOGVlQVNDZ29NMkZid1lRQ3ExdnV5TlpsRkVwSjVvaGdHUXh0VVlqbGR0LXFwSktzdWRzZTVfUmFBNXJwZFlSTFhoQlhzdzJGU3JDQklGdW5iV0lGblUybUNTM29ManhaVVNCRWhZN3hOZFppOUhueXZTMW1xSXhPZC0wUGhUY3k0NDFXeFVlM29NdXF5UVFtZ182WUpZ?oc=5",
-        "source": "NY Post",
-        "tragic": false,
-        "snark": "A quick reminder: correlation isn’t a personality trait."
-      },
-      {
         "title": "The lightning bolt realization that made Bryan Kohberger’s sister go from ‘zero to 60’ -- and suspect her brother - New York Post",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLTVydmlTWGZkem0tSEJCQlE4RHNUNElqS244VzlVNlFucy1LY3dXQ1QwaGZSZzJwbFNhNmtTOURPQ2t3V3lHVE9jWWs1QURZM3ZfQkc1Y3hOYUV4cU1rZHlSQW51N2k2QWkzNjZCY29UQVgzN2dram9rLTFwd3RJZFJpeXNMQXJoTkV2b0YzZ1plWXNudHZfVnBfa0hCbF9kTXNmbFJpTzYxODN6UWk4THVZNjJlMUl0bGh1eV9GdEZ4VEhtSk1tV2lNVHpYOVZjM0M5bDlZbHhWVUIxQ0JB?oc=5",
         "source": "NY Post",
@@ -687,9 +672,9 @@
         "snark": "We are once again speed-running avoidable confusion."
       },
       {
-        "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
-        "source": "Reuters",
+        "title": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeW1kR3hxbUdpZENKUjdESmsyWXpOV0tyb0JjRjhqZ2ZjbDJqTl9ndTNMTW1CcURnOFVFT2g2T0VKcVF0QnQ1a0dtbDRBaXRCQmFvTzhoYjdiRlF3RXltWVFCaENkQlBtNWwxeThJS0p1WDkydkJfYnFwQURrclNRd2xuYl94SW5qcy1sQjlzQkNyaGtpQUNuWmxjcjkwRnVmTjdhNXZ3?oc=5",
+        "source": "NY Post",
         "tragic": true,
         "snark": ""
       },
@@ -699,6 +684,13 @@
         "source": "Reuters",
         "tragic": false,
         "snark": "We are all trapped in a pilot episode."
+      },
+      {
+        "title": "Some loyal Gucci customers shun brand as company stands by CEO - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
+        "source": "Reuters",
+        "tragic": false,
+        "snark": "It’s giving ‘we’ll workshop it later.’"
       },
       {
         "title": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
